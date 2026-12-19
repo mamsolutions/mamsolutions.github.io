@@ -99,8 +99,11 @@ in (450 ms, ease-out). The header stays in place. Change the timings with
 ### Home hero effects
 
 On the home page, the name types in and the headshot has a rotating green-and-white
-ring. Both effects respect the visitor's reduced-motion preference; the full name
-remains available to assistive technology and when JavaScript is unavailable.
+ring. On devices with a mouse or trackpad, hovering over the hero reveals a subtle
+green glow and grid, speeds up the ring, and highlights the name. The hover effect
+also appears when keyboard focus is inside the hero. Motion respects reduced-motion
+preferences; the full name remains available to assistive technology and when
+JavaScript is unavailable.
 
 ### Project popup (Home page)
 
