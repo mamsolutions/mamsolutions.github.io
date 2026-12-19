@@ -1,0 +1,137 @@
+/* Design tokens, fonts, elements and shared components. */
+@font-face { font-family: "Raleway"; font-weight: 400; font-display: swap; src: url("../fonts/raleway-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Raleway"; font-weight: 700; font-display: swap; src: url("../fonts/raleway-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Raleway"; font-weight: 800; font-display: swap; src: url("../fonts/raleway-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-display: swap; src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 600; font-display: swap; src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 700; font-display: swap; src: url("../fonts/ibm-plex-mono-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --color-ink: #080808;
+  --color-surface: #1b1b1b;
+  --color-line: #484848;
+  --color-muted: #9c9c9c;
+  --color-white: #fff;
+  --color-green: #3f8e00;
+  --color-green-edge: #62ba1b;
+  --color-orange: #ffa217;
+  --color-orange-soft: #fff6e9;
+  --color-blue: #000aff;
+  --color-blue-soft: #d0e6ff;
+  --color-teal: #2ab090;
+  --color-teal-soft: #e0fff8;
+  --color-error: #ff7a7a;
+  --font-heading: "Raleway", system-ui, sans-serif;
+  --font-body: "IBM Plex Mono", ui-monospace, monospace;
+  --width-content: 920px;
+  --width-nav: 1110px;
+  --gutter: 20px;
+  --radius: 4px;
+  --space-section: clamp(56px, 7vw, 96px);
+  --page-in: 450ms;
+  --page-out: 300ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: var(--color-white);
+  font: 400 14px/24px var(--font-body);
+  letter-spacing: 0.01em;
+  overflow-wrap: break-word;
+}
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3 { margin: 0; font-family: var(--font-heading); font-weight: 800; line-height: 1.2; letter-spacing: normal; }
+h1 { font-size: clamp(34px, 5vw, 44px); }
+h2 { font-size: clamp(28px, 4vw, 34px); }
+h3 { font-size: 24px; }
+p, ul, figure, blockquote, dl, dd { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--color-green-edge); outline-offset: 3px; }
+.muted { color: var(--color-muted); }
+.container { width: min(100% - 2 * var(--gutter), var(--width-content)); margin-inline: auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 30; padding: 8px 12px; background: var(--color-white); color: var(--color-ink); }
+.skip-link:focus { top: 8px; }
+
+/* Header */
+.site-header { position: relative; z-index: 20; }
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100% - 2 * var(--gutter), var(--width-nav));
+  min-height: 70px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 6vw, 75px);
+  background: var(--color-surface);
+  border-radius: 0 0 8px 8px;
+}
+.nav__brand, .nav__toggle { display: none; }
+.nav__menu { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 32px; }
+.nav__links { display: flex; gap: clamp(20px, 5vw, 70px); color: var(--color-muted); }
+.nav__links a { display: inline-block; padding-block: 10px; text-decoration: none; }
+.nav__links a:hover, .nav__links a[aria-current="page"] { color: var(--color-white); }
+.socials { display: flex; gap: 8px; }
+.socials a { display: grid; place-items: center; width: 32px; height: 32px; color: #6b6b6b; }
+.socials a:hover { color: var(--color-white); }
+.socials svg { width: 16px; height: 16px; }
+
+/* Buttons */
+.btn {
+  --button-color: var(--color-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 8px 24px;
+  border: 1px solid var(--button-color);
+  border-radius: var(--radius);
+  background: var(--button-color);
+  color: var(--color-white);
+  font: 700 14px/22px var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+.btn:hover { filter: brightness(1.1); transform: translateY(-2px); }
+.btn--green { border-color: var(--color-green-edge); box-shadow: 0 8px 15px rgb(63 142 0 / 0.3); }
+.btn--orange { --button-color: var(--color-orange); }
+.btn--blue { --button-color: var(--color-blue); }
+.btn--teal { --button-color: var(--color-teal); }
+.btn--large { padding: 20px 64px; font-size: 16px; }
+.btn--block { width: 100%; min-height: 50px; }
+.btn:disabled { opacity: 0.6; cursor: wait; transform: none; }
+.chevron { width: 6px; height: 10px; flex: none; }
+
+.site-footer { padding: 23px var(--gutter); background: var(--color-surface); color: var(--color-muted); text-align: center; }
+
+/* Mobile navigation (collapses only when JavaScript is available) */
+@media (max-width: 860px) {
+  .nav { flex-wrap: wrap; width: 100%; border-radius: 0; padding-inline: var(--gutter); }
+  .nav__brand { display: block; font: 800 20px var(--font-heading); text-decoration: none; }
+  .nav__menu { flex: 0 0 100%; flex-direction: column; align-items: flex-start; gap: 8px; padding-bottom: 16px; }
+  .nav__links { flex-direction: column; gap: 0; }
+  .js .nav__toggle { display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: var(--color-white); cursor: pointer; }
+  .js .nav__menu { display: none; }
+  .js .nav__menu.is-open { display: flex; }
+  .nav__bars, .nav__bars::before, .nav__bars::after { width: 22px; height: 2px; background: currentColor; }
+  .nav__bars { position: relative; }
+  .nav__bars::before, .nav__bars::after { content: ""; position: absolute; left: 0; }
+  .nav__bars::before { top: -7px; }
+  .nav__bars::after { top: 7px; }
+}
+
+/* Page transitions: content eases in on load and eases out before leaving.
+   The header stays put so the navigation feels steady between pages. */
+@keyframes page-in { from { opacity: 0; } }
+main, .site-footer { animation: page-in var(--page-in) ease-out backwards; }
+body.is-leaving :is(main, .site-footer) { opacity: 0; transition: opacity var(--page-out) ease-in; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, ::backdrop { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
