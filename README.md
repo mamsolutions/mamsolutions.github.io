@@ -196,6 +196,6 @@ Automated checks (layout, menu, carousel, form, page transitions and popup) were
 
 - [Swiper](https://swiperjs.com/): MIT, see `assets/vendor/swiper/LICENSE`
 - Raleway and IBM Plex Mono: SIL Open Font License, see `assets/fonts/`
-- Social icons: [Font Awesome Free](https://fontawesome.com/license/free), CC BY 4.0
+- Social icons: [Font Awesome Free](https://fontawesome.com/license/free), CC BY 4.0; [Bootstrap Icons](https://icons.getbootstrap.com/), MIT; and [Simple Icons](https://github.com/simple-icons/simple-icons), CC0
 - Design: "Personal Portfolio Template" from the Figma Community. Check the
   licence on its community page before redistributing this template.

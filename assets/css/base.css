@@ -60,7 +60,8 @@ a { color: inherit; }
 
 
 /* Header */
-.site-header { position: relative; z-index: 20; }
+.site-header { position: relative; z-index: 20; isolation: isolate; }
+.site-header::before { content: ""; position: absolute; z-index: -1; inset: 0; background: radial-gradient(ellipse at center, rgb(98 186 27 / 0.34), transparent 68%), linear-gradient(rgb(255 255 255 / 0.09) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.09) 1px, transparent 1px); background-size: auto, 32px 32px, 32px 32px; mask-image: radial-gradient(ellipse at center, #000 0%, transparent 76%); opacity: 1; pointer-events: none; }
 .nav {
   display: flex;
   align-items: center;
