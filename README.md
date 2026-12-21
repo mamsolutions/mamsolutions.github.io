@@ -30,6 +30,7 @@ assets/
   js/config.js        your settings (edit this)
   js/nav.js           mobile menu
   js/transitions.js   fade-out when changing pages
+  js/intro.js         home page gamified intro splash
   js/modal.js         project popup on the Home page
   js/carousel.js      recent work carousel
   js/projects.js      case study filter and deep links
@@ -104,6 +105,12 @@ green glow and grid, speeds up the ring, and highlights the name. The hover effe
 also appears when keyboard focus is inside the hero. Motion respects reduced-motion
 preferences; the full name remains available to assistive technology and when
 JavaScript is unavailable.
+
+### Home intro splash
+
+The home page opens with a short, game-inspired intro screen. Visitors can start or
+skip it, press Escape, or wait for it to close automatically. It does not appear on
+the other pages, and its animation is shortened for reduced-motion preferences.
 
 ### Project popup (Home page)
 

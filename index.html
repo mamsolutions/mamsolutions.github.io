@@ -15,6 +15,21 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<section class="intro-splash" data-intro-splash aria-labelledby="intro-title">
+  <div class="intro-splash__panel">
+    <p class="intro-splash__eyebrow">MAM // PORTFOLIO SYSTEM</p>
+    <div class="intro-splash__level" aria-hidden="true">01</div>
+    <p class="intro-splash__status">PLAYER DETECTED <span>● ONLINE</span></p>
+    <h1 id="intro-title">Ready to explore?</h1>
+    <p class="intro-splash__copy">Loading Michael Mendoza’s digital workspace.</p>
+    <div class="intro-splash__progress" aria-hidden="true"><span></span></div>
+    <div class="intro-splash__footer">
+      <span>FULL STACK ENGINEER <span aria-hidden="true">//</span> PH</span>
+      <button class="intro-splash__start" type="button" data-intro-start>Start exploring <span aria-hidden="true">→</span></button>
+    </div>
+    <!-- <a class="intro-splash__skip" href="#main">Skip intro</a> -->
+  </div>
+</section>
 <header class="site-header">
   <nav class="nav" aria-label="Main">
     <a class="nav__brand" href="index.html">Michael Mendoza</a>
@@ -37,7 +52,7 @@
     </div>
   </nav>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="hero">
   <div class="container hero__grid">
     <div class="hero__text">
@@ -59,27 +74,35 @@
   </div>
   <div class="carousel" data-carousel>
     <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Previous project"><svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-    <div class="swiper"><ul class="swiper-wrapper"><li class="swiper-slide work">
-          <img src="assets/img/project-4.svg" alt="Preview of recent project 4" width="445" height="300" loading="lazy">
-          <h3>Work name here</h3>
-          <p class="muted">Labore et dolore magna aliqua. Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
-          <a class="btn btn--green" href="projects.html" data-project-modal data-details="Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.">Know more <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
-        </li><li class="swiper-slide work">
-          <img src="assets/img/project-5.svg" alt="Preview of recent project 5" width="445" height="300" loading="lazy">
-          <h3>Work name here</h3>
-          <p class="muted">Labore et dolore magna aliqua. Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
-          <a class="btn btn--green" href="projects.html" data-project-modal data-details="Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.">Know more <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
-        </li><li class="swiper-slide work">
+    <div class="swiper">
+      <ul class="swiper-wrapper">
+        <li class="swiper-slide work">
+          <img src="assets/img/animaticmedia.jpg" alt="Preview of recent project 4" width="445" height="300" loading="lazy">
+          <h3>Animaticmedia</h3>
+          <p class="muted">Animaticmedia - Video, Animation and Motion Capture. A product of Interactive Art Services and part of development team (2016).</p>
+          <a class="btn btn--green" href="https://www.animaticmedia.com" data-project-modal data-details="My primary responsibility was to lead the migration of the legacy system build in .NET to an open-source solution. Along with the team, I was responsible for the design and implementation of the new system and we used PHP for backend, Angular for its frontend and migrated it to AWS. We successfully deployed the initial version of the system." data-modal-website="https://www.animaticmedia.com">Know more <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        </li>
+        <li class="swiper-slide work">
+          <img src="assets/img/storyboards.jpg" alt="Preview of recent project 5" width="445" height="300" loading="lazy">
+          <h3>Storyboards</h3>
+          <p class="muted">Storyboards - Artists, Illustrators, Sketch Artists. A product of Interactive Art Services and part of development team (2016).</p>
+          <a class="btn btn--green" href="https://storyboards.com" data-project-modal data-details="My primary responsibility was to lead the migration of the legacy system build in .NET to an open-source solution. Along with the team, I was responsible for the design and implementation of the new system and we used PHP for backend, Angular for its frontend and migrated it to AWS. We successfully deployed the initial version of the system.">Know more <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        </li>
+        <li class="swiper-slide work">
           <img src="assets/img/project-1.svg" alt="Preview of recent project 1" width="445" height="300" loading="lazy">
           <h3>Work name here</h3>
           <p class="muted">Labore et dolore magna aliqua. Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
           <a class="btn btn--green" href="projects.html#fintech" data-project-modal data-details="Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.">Know more <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
-        </li><li class="swiper-slide work">
+        </li>
+        <li class="swiper-slide work">
           <img src="assets/img/project-2.svg" alt="Preview of recent project 2" width="445" height="300" loading="lazy">
           <h3>Work name here</h3>
           <p class="muted">Labore et dolore magna aliqua. Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
           <a class="btn btn--green" href="projects.html#edtech" data-project-modal data-details="Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.">Know more <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
-        </li></ul></div>
+        </li>
+      </ul>
+    </div>
+
     <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Next project"><svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
     <div class="carousel__dots swiper-pagination"></div>
   </div>
@@ -137,7 +160,8 @@
     <h2 id="project-modal-title" data-modal-title></h2>
     <p class="muted" data-modal-summary></p>
     <p class="muted" data-modal-details></p>
-    <a class="btn btn--green" href="projects.html" data-modal-link>View case study <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <!-- <p class="muted" data-modal-website><a class="btn btn--green" href="" target="_blank" rel="noopener noreferrer">Visit Website <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p> -->
+    <a class="btn btn--green" target="__blank" href="javascript:void(0)" data-modal-link>View Website <svg class="chevron" viewBox="0 0 6 10" aria-hidden="true"><path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
   </div>
 </dialog>
 <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
@@ -148,5 +172,6 @@
 <script src="assets/js/modal.js" defer></script>
 <script src="assets/js/contact.js" defer></script>
 <script src="assets/js/typing.js" defer></script>
+<script src="assets/js/intro.js" defer></script>
 </body>
 </html>

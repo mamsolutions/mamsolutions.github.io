@@ -1,5 +1,31 @@
 /* Page sections. Base sizes follow the 1280px Figma frame. */
 
+/* Home intro splash */
+.intro-splash { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; background: radial-gradient(ellipse at center, #14230d, #080808 70%); color: var(--color-white); }
+.intro-splash[hidden], body:has(#main:target) .intro-splash { display: none; }
+.intro-splash__panel { position: relative; width: min(100%, 560px); padding: clamp(24px, 6vw, 48px); border: 1px solid rgb(98 186 27 / 0.65); background: linear-gradient(145deg, rgb(27 27 27 / 0.96), rgb(8 8 8 / 0.98)); box-shadow: 0 0 70px rgb(63 142 0 / 0.18), inset 0 0 40px rgb(63 142 0 / 0.06); }
+.intro-splash__panel::before, .intro-splash__panel::after { content: ""; position: absolute; width: 14px; height: 14px; border-color: var(--color-green-edge); border-style: solid; }
+.intro-splash__panel::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
+.intro-splash__panel::after { right: -1px; bottom: -1px; border-width: 0 2px 2px 0; }
+.intro-splash__eyebrow, .intro-splash__status, .intro-splash__footer { font: 600 11px/1.5 var(--font-body); letter-spacing: 0.12em; }
+.intro-splash__eyebrow { color: var(--color-green-edge); }
+.intro-splash__level { margin-top: 20px; color: rgb(98 186 27 / 0.17); font: 800 clamp(92px, 22vw, 148px)/0.9 var(--font-heading); letter-spacing: -0.08em; }
+.intro-splash__status { display: flex; justify-content: space-between; margin-top: 18px; color: var(--color-muted); }
+.intro-splash__status span { color: var(--color-green-edge); }
+.intro-splash__panel h1 { margin-top: 12px; font-size: clamp(28px, 6vw, 40px); }
+.intro-splash__copy { margin-top: 10px; color: var(--color-muted); }
+.intro-splash__progress { height: 5px; margin-top: 28px; overflow: hidden; background: #303030; }
+.intro-splash__progress span { display: block; width: 100%; height: 100%; transform: scaleX(0); transform-origin: left; background: linear-gradient(90deg, var(--color-green), var(--color-green-edge), var(--color-white)); animation: intro-progress 2200ms linear forwards; }
+@keyframes intro-progress { to { transform: scaleX(1); } }
+.intro-splash__footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 24px; color: var(--color-muted); }
+.intro-splash__footer > span > span { color: var(--color-green-edge); }
+.intro-splash__start { padding: 12px 16px; border: 1px solid var(--color-green-edge); border-radius: 2px; background: var(--color-green); color: var(--color-white); font: 700 13px/1.3 var(--font-body); cursor: pointer; transition: background-color 160ms ease, transform 160ms ease; }
+.intro-splash__start span { margin-left: 8px; }
+.intro-splash__start:hover { transform: translateY(-2px); background: #4fae00; }
+.intro-splash__skip { display: inline-block; margin-top: 18px; color: var(--color-muted); font: 400 12px/1.5 var(--font-body); }
+.intro-splash__skip:hover { color: var(--color-white); }
+.intro-splash.is-closing { opacity: 0; visibility: hidden; transition: opacity 300ms ease, visibility 300ms; }
+
 /* Hero */
 .hero { position: relative; isolation: isolate; padding: clamp(40px, 6vw, 80px) 0 45px; transition: background-color 350ms ease, box-shadow 350ms ease; }
 .hero-name-green { color: var(--color-green-name); }
@@ -125,7 +151,7 @@ html:has(.modal[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .modal[open]::backdrop { background: rgb(0 0 0 / 0.75); animation: backdrop-in 320ms ease-out; }
 .modal.is-closing { animation: modal-out 240ms ease-in forwards; }
 .modal.is-closing::backdrop { animation: backdrop-out 240ms ease-in forwards; }
-.modal__image { width: 100%; height: 100%; min-height: 240px; object-fit: cover; }
+.modal__image { width: 100%; height: 100%; min-height: 240px; object-fit: cover; object-position: center left;}
 .modal__body { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 40px 32px 32px; }
 .modal__body h2 { font-size: 28px; }
 .modal__body .btn { margin-top: 8px; }

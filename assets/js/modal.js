@@ -10,6 +10,7 @@
   const title = dialog.querySelector("[data-modal-title]");
   const summary = dialog.querySelector("[data-modal-summary]");
   const details = dialog.querySelector("[data-modal-details]");
+  // const website = dialog.querySelector("[data-modal-website]");
   const caseStudyLink = dialog.querySelector("[data-modal-link]");
 
   // Copy the clicked slide's content into the popup. textContent keeps it text-only.
@@ -22,12 +23,14 @@
     summary.textContent = slide.querySelector("p").textContent;
     details.textContent = trigger.dataset.details || "";
     details.hidden = !trigger.dataset.details;
+    // website.setAttribute("href", trigger.getAttribute("href") || "");
     caseStudyLink.setAttribute("href", trigger.getAttribute("href"));
   };
 
   let openedBy = null; // Some browsers do not focus a link on click, so remember it ourselves.
 
   const open = (trigger) => {
+    console.log(website);
     openedBy = trigger;
     fill(trigger);
     dialog.classList.remove(CLOSING_CLASS);
