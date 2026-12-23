@@ -24,13 +24,19 @@
     details.textContent = trigger.dataset.details || "";
     details.hidden = !trigger.dataset.details;
     // website.setAttribute("href", trigger.getAttribute("href") || "");
-    caseStudyLink.setAttribute("href", trigger.getAttribute("href"));
+
+    const href = trigger.getAttribute("href");
+    if (href && href !== "#" && !href.startsWith("javascript:")) {
+      caseStudyLink.setAttribute("href", href);
+      caseStudyLink.style.display = "";
+    } else {
+      caseStudyLink.style.display = "none";
+    }
   };
 
   let openedBy = null; // Some browsers do not focus a link on click, so remember it ourselves.
 
   const open = (trigger) => {
-    console.log(website);
     openedBy = trigger;
     fill(trigger);
     dialog.classList.remove(CLOSING_CLASS);
