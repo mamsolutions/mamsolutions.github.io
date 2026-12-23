@@ -58,6 +58,7 @@
 .section--dark { background: var(--color-ink); }
 .section--divided { border-top: 1px solid #eee; }
 .section__intro { width: min(100% - 2 * var(--gutter), 570px); margin: 0 auto 60px; text-align: center; }
+.section__intro--cta { margin-bottom: 0; }
 .section__intro h2, .section__intro h1 { margin-bottom: 10px; }
 
 /* Case studies */

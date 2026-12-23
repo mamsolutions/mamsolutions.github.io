@@ -21,6 +21,7 @@
   --color-teal: #2ab090;
   --color-teal-soft: #e0fff8;
   --color-error: #ff7a7a;
+  --color-gold: #D4A017;
   --font-heading: "Raleway", system-ui, sans-serif;
   --font-body: "IBM Plex Mono", ui-monospace, monospace;
   --width-content: 920px;
@@ -56,6 +57,9 @@ a { color: inherit; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip-link { position: absolute; left: 8px; top: -60px; z-index: 30; padding: 8px 12px; background: var(--color-white); color: var(--color-ink); }
 .skip-link:focus { top: 8px; }
+.text-gold { color: var(--color-gold); }
+.italic { font-style: italic; }
+.bold { font-weight: 700; }
 
 
 /* Header */
